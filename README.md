@@ -64,16 +64,10 @@ ESP32 | MQTT | GitHub | REST APIs
 
 ---
 
-## 📊 GitHub Stats
-
-![Baraa's GitHub stats](https://github-readme-stats.vercel.app/api?username=baraa-wehbeE&show_icons=true&include_all_commits=true&count_private=true)
-
----
-
 ## 📫 Connect With Me
 
-- LinkedIn: (add your link)
-- GitHub: (your profile link)
+- LinkedIn: [in] https://www.linkedin.com/in/baraa-wehbe-109635274
+- Email: 📧 baraawehbe05@gmail.com
 
 ---
 
