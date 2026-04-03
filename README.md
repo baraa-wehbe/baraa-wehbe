@@ -64,10 +64,17 @@ ESP32 | MQTT | GitHub | REST APIs
 
 ---
 
-## 📬 Connect With Me
+<h2 align="center">📬 Connect With Me</h2>
 
-[![LinkedIn](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)](https://www.linkedin.com/in/baraa-wehbe-109635274)
-[![Gmail](https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg)](mailto:baraawehbe05@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/baraa-wehbe-109635274" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:baraawehbe05@gmail.com" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" width="40" height="40">
+  </a>
+</p>
 
 ---
 
