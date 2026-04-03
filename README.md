@@ -66,7 +66,7 @@ ESP32 | MQTT | GitHub | REST APIs
 
 ## 📊 GitHub Stats
 
-![Baraa's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+![Baraa's GitHub stats](https://github-readme-stats.vercel.app/api?username=baraa-wehbeE&show_icons=true&include_all_commits=true&count_private=true)
 
 ---
 
